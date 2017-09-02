@@ -15,9 +15,9 @@ is_active                               # 유저 활성화 상태
 ClubController                          # ManyToMany
 ```
 
-# Club과 User를 연결해준다
 ### class ClubController()
 ```python
+# Club과 User를 연결해준다
 User                                    # ManyToMany
 Club                                    # ManyToMany
 permission
