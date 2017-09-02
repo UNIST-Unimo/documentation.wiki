@@ -12,10 +12,18 @@ password
 email                                   # UNIST 인증용 이메일
 is_admin
 is_active                               # 유저 활성화 상태
-Club                                    # ManyToMany
+ClubController                          # ManyToMany
 ```
 
-### class Club(models.Model) :white_check_mark:
+# Club과 User를 연결해준다
+### class ClubController()
+```python
+User                                    # ManyToMany
+Club                                    # ManyToMany
+permission
+```
+
+### class Club()
 ```python
 club_name
 introduce
