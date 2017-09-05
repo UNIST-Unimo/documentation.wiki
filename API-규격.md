@@ -1,11 +1,29 @@
 # 기본적인 구조
-/api
+1. 앞에 /api/를 붙인다.
+2. URI는 소문자를 사용한다.
+3. 맨 뒤에는 slash(/)를 붙이지 않는다.
 
 # User
 
+## User information
+GET  /api/user
+POST /api/user
+POST /api/user/password
+
+## Auth
+GET /api/auth
+
+GET /api/user/{user-id}    유저 마이페이지
+POST /api/user/{user-id}
 # Club
+/api/club/{club-id}
 
 # Post
+GET    /api/post/                모든 포스트 읽기 (최근 10개만)
+GET    /api/post/{post-id}       특정 포스트 읽기
+POST   /api/post/                포스트 생성
+PUT    /api/post/{post-id}       포스트 수정
+DELETE /api/post/{post-id}       포스트 삭제
 
 # Notice
 
