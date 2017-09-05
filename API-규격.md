@@ -34,7 +34,6 @@ POST   /api/post/                포스트 생성
 PUT    /api/post/{post-id}       포스트 수정
 DELETE /api/post/{post-id}       포스트 삭제
 ```
-
 # Notice
 ```
 GET    /api/notice/                  모든 공지사항 읽기 (최근 10개만)
@@ -44,5 +43,5 @@ PUT    /api/notice/{notice-id}       공지사항 수정
 DELETE /api/notice/{notice-id}       공지사항 삭제
 ```
 # Admin
-
-#
+우선 Flask에 어드민 모듈이 있는지 확인해보고, 있으면 그걸 이용합시다.
+굳이 미리 만들 필요는 없는듯
