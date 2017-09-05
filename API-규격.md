@@ -6,9 +6,12 @@
 # User
 
 ## User information
+```
 GET  /api/user
 POST /api/user
 POST /api/user/password
+```
+
 
 ## Auth
 ```
