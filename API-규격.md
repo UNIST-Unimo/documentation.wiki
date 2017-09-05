@@ -1,5 +1,5 @@
 # 기본적인 구조
-[http://meetup.toast.com/posts/92](http://meetup.toast.com/posts/92)이걸 참조합시당
+[http://meetup.toast.com/posts/92](http://meetup.toast.com/posts/92) 이걸 참조합시당
 1. 앞에 /api/를 붙인다.
 2. URI는 소문자를 사용한다.
 3. 맨 뒤에는 slash(/)를 붙이지 않는다.
