@@ -11,15 +11,12 @@ GET  /api/user
 POST /api/user
 POST /api/user/password
 ```
-
-
 ## Auth
 ```
 GET /api/auth
 GET /api/user/{user-id}    유저 마이페이지
 POST /api/user/{user-id}
 ```
-
 # Club
 /api/club/{club-id}
 
@@ -33,7 +30,13 @@ DELETE /api/post/{post-id}       포스트 삭제
 ```
 
 # Notice
-
+```
+GET    /api/notice/                  모든 공지사항 읽기 (최근 10개만)
+GET    /api/notice/{notice-id}       특정 공지사항 읽기
+POST   /api/notice/                  공지사항 생성
+PUT    /api/notice/{notice-id}       공지사항 수정
+DELETE /api/notice/{notice-id}       공지사항 삭제
+```
 # Admin
 
 #
