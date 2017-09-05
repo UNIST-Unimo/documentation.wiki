@@ -7,18 +7,24 @@
 
 ## User information
 ```
-GET  /api/user
-POST /api/user
-POST /api/user/password
+GET  /api/user                          유저 정보
+POST /api/user                          유저 정보 수정
+POST /api/user/new-password             새 비밀번호 발급
 ```
 ## Auth
 ```
 GET /api/auth
-GET /api/user/{user-id}    유저 마이페이지
+GET /api/user/{user-id}    유저 정보
 POST /api/user/{user-id}
 ```
 # Club
-/api/club/{club-id}
+```
+GET    /api/post/                모든 동아리 목록
+GET    /api/post/{post-id}       특정 동아리 정보 가져오기
+POST   /api/post/                동아리 생성
+PUT    /api/post/{post-id}       동아리 정보 수정
+DELETE /api/post/{post-id}       동아리 삭제
+```
 
 # Post
 ```
