@@ -7,15 +7,15 @@
 
 ## User information
 ```
-GET  /api/user                          유저 정보
-POST /api/user                          유저 정보 수정
-POST /api/user/new-password             새 비밀번호 발급
+POST   /api/user/                         회원가입
+GET    /api/user/{user-id}                유저 정보
+POST   /api/user/{user-id}                유저 정보 수정
+DELETE /api/user/{user-id}                회원 탈퇴
 ```
 ## Auth
 ```
-GET /api/auth
-GET /api/user/{user-id}    유저 정보
-POST /api/user/{user-id}
+POST   /api/auth                          로그인 토큰 발급
+POST   /api/user/new-password             새 비밀번호 발급
 ```
 # Club
 ```
